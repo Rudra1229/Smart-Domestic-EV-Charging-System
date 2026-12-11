@@ -1,1 +1,22 @@
 Add Arduino gitignore configuration
+
+# Arduino build files
+build/
+*.elf
+*.hex
+*.bin
+*.o
+*.a
+
+# Temporary files
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+
+# Arduino IDE temporary files
+*.ino.cpp
